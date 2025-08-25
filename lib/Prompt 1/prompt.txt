@@ -1,0 +1,1 @@
+let's create a flutter app that's a list of dreams. Each item in the list is a hero, and by that I mean, when you click on it, you are taken to a detail view of it
